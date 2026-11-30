@@ -3043,5 +3043,85 @@
     "summary": "",
     "categories": [],
     "analysedAt": "2026-11-23T20:51:52.963Z"
+  },
+  {
+    "bill": {
+      "billId": 4179,
+      "shortTitle": "Work Experience (Schools) Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-11-30T20:58:03.797206",
+      "isAct": false,
+      "currentStage": {
+        "description": "2nd reading",
+        "abbreviation": "2R",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4179"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-11-30T21:57:04.821Z"
+  },
+  {
+    "bill": {
+      "billId": 4316,
+      "shortTitle": "Finance Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-11-30T19:14:24.6801919",
+      "isAct": false,
+      "currentStage": {
+        "description": "Committee of the whole House",
+        "abbreviation": "COTWH",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4316"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-11-30T21:57:05.064Z"
+  },
+  {
+    "bill": {
+      "billId": 4307,
+      "shortTitle": "Flooding Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-11-30T16:59:27.1976175",
+      "isAct": false,
+      "currentStage": {
+        "description": "2nd reading",
+        "abbreviation": "2R",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4307"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-11-30T21:57:05.264Z"
+  },
+  {
+    "bill": {
+      "billId": 4178,
+      "shortTitle": "Hospice Funding Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-11-30T16:40:46.9137826",
+      "isAct": false,
+      "currentStage": {
+        "description": "2nd reading",
+        "abbreviation": "2R",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4178"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-11-30T21:57:05.532Z"
   }
 ]
