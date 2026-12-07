@@ -3123,5 +3123,45 @@
     "summary": "",
     "categories": [],
     "analysedAt": "2026-11-30T21:57:05.532Z"
+  },
+  {
+    "bill": {
+      "billId": 4319,
+      "shortTitle": "Energy Independence Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-12-07T21:55:09.2477416",
+      "isAct": false,
+      "currentStage": {
+        "description": "Committee stage",
+        "abbreviation": "CS",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4319"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-12-07T22:28:49.544Z"
+  },
+  {
+    "bill": {
+      "billId": 4332,
+      "shortTitle": "Powers of Attorney Bill",
+      "currentHouse": "Commons",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-12-07T16:42:23.5331164",
+      "isAct": false,
+      "currentStage": {
+        "description": "2nd reading",
+        "abbreviation": "2R",
+        "house": "Commons"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4332"
+    },
+    "textAvailable": false,
+    "summary": "",
+    "categories": [],
+    "analysedAt": "2026-12-07T22:28:49.820Z"
   }
 ]
