@@ -3163,5 +3163,45 @@
     "summary": "",
     "categories": [],
     "analysedAt": "2026-12-07T22:28:49.820Z"
+  },
+  {
+    "bill": {
+      "billId": 4296,
+      "shortTitle": "Church Appointments (Repeal of Discriminatory Provision) Bill",
+      "currentHouse": "Unassigned",
+      "originatingHouse": "Commons",
+      "lastUpdate": "2026-12-14T09:28:52.0433596",
+      "isAct": false,
+      "currentStage": {
+        "description": "Royal Assent",
+        "abbreviation": "RA",
+        "house": "Unassigned"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4296"
+    },
+    "textAvailable": true,
+    "summary": "Analysis failed due to an error.",
+    "categories": [],
+    "analysedAt": "2026-12-15T06:06:08.945Z"
+  },
+  {
+    "bill": {
+      "billId": 4150,
+      "shortTitle": "Health and Disability Benefits Reform Bill [HL]",
+      "currentHouse": "Lords",
+      "originatingHouse": "Lords",
+      "lastUpdate": "2026-12-14T09:07:17.0023722",
+      "isAct": false,
+      "currentStage": {
+        "description": "Committee stage",
+        "abbreviation": "CS",
+        "house": "Lords"
+      },
+      "billUrl": "https://bills.parliament.uk/bills/4150"
+    },
+    "textAvailable": true,
+    "summary": "Analysis failed due to an error.",
+    "categories": [],
+    "analysedAt": "2026-12-15T06:06:09.183Z"
   }
 ]
